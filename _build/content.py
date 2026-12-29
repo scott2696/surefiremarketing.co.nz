@@ -81,6 +81,22 @@ TOOLS = [
   good=["Full walk-through videos, not only the software","Low entry price"],
   watch=["Amazon KDP asks publishers to declare AI-generated text and images","Check every picture and sentence before a child sees it","Copyright in AI-made work is unsettled in many countries"],
   verdict="Good fun for a personal project. For a book you plan to sell, expect to do plenty of rewriting."),
+ dict(slug="instadoodle", name="InstaDoodle", cat="Whiteboard video", guide="interactive-video",
+  title="InstaDoodle Review: AI Whiteboard Videos, Price and Limits",
+  line="Makes hand-drawn whiteboard videos from text, templates or your own images.",
+  price="From US$47 a month", refund="60 days", best="Teachers and businesses that explain things often",
+  does=["Draws scenes from a text prompt or turns your photos into doodles","Includes 1,000+ ready-made drawings and 14+ templates","Adds voiceovers and background music","Exports in 1080p; dearer plans add 2K and 4K"],
+  good=["Runs without filming anything","A 60-day refund period gives you time to finish a real project"],
+  watch=["The commercial licence is listed on the Pro plan at US$67 a month, not on Standard","Standard includes 150 AI credits. Ask how many videos that makes","A monthly fee is poor value if you only need one or two videos"],
+  verdict="A good current choice for whiteboard video, and one that is actually on sale. Make everything you need in a month or two, then decide if it's worth keeping."),
+ dict(slug="salehoo", name="SaleHoo", cat="Online selling", guide="dropshipping-nz",
+  title="SaleHoo Review: NZ-Founded Supplier Directory and Price",
+  line="A directory of wholesale and dropshipping suppliers, founded in Christchurch in 2005.",
+  price="From US$9 a month, billed yearly; US$299 one-time", refund="60 days", best="New online sellers who need to find suppliers",
+  does=["Lists 8,000+ suppliers that SaleHoo says it has vetted","Offers product research tools","Starter plan connects one Shopify store, with 200 product imports a month","Includes training and support"],
+  good=["A New Zealand company with a 20-year history","Refund period is long enough to contact real suppliers and test them"],
+  watch=["The US$9 monthly price is charged for the whole year up front","Starter limits you to contacting 100 suppliers a month","Vetted doesn't mean right for you. Order a sample before you sell anything","Check delivery times and freight costs to New Zealand for each supplier"],
+  verdict="A sensible shortcut if finding suppliers is what's holding you back. It won't choose a product people want, so do that work first."),
 ]
 GUIDES = [
  dict(slug="ai-receptionist-nz", name="AI receptionists", title="AI Receptionist NZ: How It Works and What to Ask",
@@ -109,11 +125,18 @@ GUIDES = [
   body="""<p>An interactive video lets the viewer click inside it. They might pick a topic, answer a question or go to a booking page. It works well when different customers need different answers.</p>
 <h2>Good uses</h2><ul><li>Helping someone choose between products</li><li>Staff training with questions along the way</li><li>Answering common questions before a sales call</li></ul>
 <h2>Make your first one</h2><ol><li>Choose one decision your customers find hard.</li><li>Draw it as a tree with no more than three branches.</li><li>Write a script of under a minute for each branch.</li><li>Film them all in one place, on one day, with the same light.</li><li>Add the buttons and link the clips together.</li><li>Test it on a phone and check where people stop watching.</li></ol>
-<h2>What about whiteboard videos?</h2><p>Whiteboard videos show drawings appearing as someone talks. They suit simple explanations and need no filming. They aren't interactive, so viewers watch from start to finish.</p>"""),
+<h2>What about whiteboard videos?</h2><p>Whiteboard videos show drawings appearing as someone talks. They suit simple explanations and need no filming. They aren't interactive, so viewers watch from start to finish. For a one-off, a free trial or a drawing app and your phone may be enough.</p>"""),
  dict(slug="how-to-make-an-ebook", name="Making an ebook", title="How to Make an Ebook: 7 Steps, Free or Paid",
   h1="How to make an ebook", line="From rough idea to finished file, with or without paid software.",
   body="""<p>A short, useful ebook can bring in email sign-ups or show customers what you know. The writing matters far more than the software.</p>
 <h2>Seven steps</h2><ol><li>Pick one question your customers ask often.</li><li>List five to eight points that answer it.</li><li>Write a page on each in plain words.</li><li>Ask someone outside your trade to read it.</li><li>Lay it out in a document editor or an ebook tool.</li><li>Make a clear cover with a title people can read at small size.</li><li>Export a PDF for downloads, or an EPUB for ebook stores.</li></ol>
 <h2>Free or paid?</h2><p>A word processor can export a PDF at no cost. Paid ebook makers mostly save layout time. Try the free route first, and pay only if design is what slows you down.</p>
 <h2>Children's books</h2><p>Picture books need fewer words but much more care with illustrations. If you use AI for text or pictures, check each page closely. Amazon KDP also asks you to declare AI-generated content when you publish.</p>"""),
+ dict(slug="dropshipping-nz", name="Dropshipping in NZ", title="Dropshipping NZ: How to Start and What It Costs",
+  h1="Dropshipping in New Zealand", line="How it works, what the law expects of you and how to test an idea cheaply.",
+  body="""<p>With dropshipping, you sell a product online and your supplier posts it straight to the customer. You don't hold stock. You do carry the customer's expectations, and that's where most of the work is.</p>
+<h2>Start in seven steps</h2><ol><li>Pick one type of customer you understand.</li><li>List ten products they already buy, and check local prices.</li><li>Find two suppliers for each of your best three products.</li><li>Order samples to your own address. Time the delivery and check the quality.</li><li>Work out your profit after product, freight, payment fees, ads and returns.</li><li>Set up a simple shop with clear delivery times.</li><li>Test with a small budget you can afford to lose.</li></ol>
+<h2>What the law expects</h2><ul><li><b>Faulty goods are your problem.</b> Under the Consumer Guarantees Act, the customer deals with you, not your overseas supplier.</li><li><b>Claims must be true.</b> The Fair Trading Act covers descriptions, delivery times and “was” prices.</li><li><b>Tax applies.</b> Profit is taxable income. You must register for GST once turnover passes NZ$60,000 in 12 months. Ask an accountant how GST applies to goods sent from overseas.</li></ul>
+<h2>Where people go wrong</h2><ul><li>Selling the same item as hundreds of other shops, with nothing to set theirs apart</li><li>Hiding three-week delivery times</li><li>Forgetting the cost of returns</li></ul>
+<h2>Do you need a supplier directory?</h2><p>No. You can search supplier marketplaces and contact makers yourself for free. A paid directory saves time on searching and basic checks. You still need to order samples.</p>"""),
 ]

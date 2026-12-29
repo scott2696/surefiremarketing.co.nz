@@ -20,7 +20,7 @@ with sync_playwright() as pw:
         pg.set_viewport_size({'width':n,'height':n}); pg.set_content(f'<body style="margin:0">{(R/"assets/favicon.svg").read_text()}'); pg.screenshot(path=f'assets/favicon-{n}.png',omit_background=True)
     for w in (1280,390):
         pg.set_viewport_size({'width':w,'height':900})
-        for n,u in (('home','/'),('tool','/tools/starprofits-ai/'),('guide','/guides/ai-receptionist-nz/')):
+        for n,u in (('home','/'),('tool','/tools/salehoo/'),('guide','/guides/dropshipping-nz/')):
             pg.goto('http://localhost:8791'+u); pg.wait_for_timeout(500)
             print(w,u,'overflow',pg.evaluate('document.documentElement.scrollWidth-innerWidth'))
             pg.screenshot(path=f'{out}/{n}_{w}.png',full_page=(n=='home'))

@@ -23,4 +23,4 @@ nav{display:flex;gap:22px}nav a{color:var(--ink);font-weight:600;padding:10px 0}
 .foot{background:var(--ink);color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}.foot a{display:block;color:#fff;padding:6px 0}.foot .fine{grid-column:1/-1;font-size:14px;max-width:none;margin:0}
 .dark+.x,.dark{border-bottom:1px solid #4a4570}
 @media(max-width:640px){.rows a{grid-template-columns:minmax(0,1fr)}}
-@media(min-width:1000px){.five{grid-template-columns:repeat(5,minmax(0,1fr))}.five a{padding:20px}}
+@media(min-width:1000px){.five{grid-template-columns:repeat(3,minmax(0,1fr))}}

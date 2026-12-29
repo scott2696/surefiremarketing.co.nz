@@ -1,13 +1,51 @@
 {
-  "_note": "Paste each JVZoo affiliate link in 'affiliate' once approved, then run: python3 _build/build.py. While it is empty the button goes to the vendor's own site and earns nothing.",
-  "callfluent": {"affiliate": "", "vendor": "https://callfluent.com/"},
-  "agentsmith": {"affiliate": "", "vendor": "https://agentsmith.talk/"},
-  "qroq": {"affiliate": "", "vendor": "https://qroq-qr.com/"},
-  "starprofits-ai": {"affiliate": "", "vendor": "https://starprofitsai.com/"},
-  "revrescue-ai": {"affiliate": "", "vendor": "https://sales.revrescueapp.com/"},
-  "leadsgorilla": {"affiliate": "", "vendor": "https://leadsgorilla.io/"},
-  "interactr": {"affiliate": "", "vendor": "https://interactr.io/"},
-  "easy-sketch-pro": {"affiliate": "", "vendor": "https://easysketchpro.com/"},
-  "sqribble": {"affiliate": "", "vendor": "https://sqribble.com/"},
-  "ai-childrens-book-maker": {"affiliate": "", "vendor": "https://gptdash.com/childrens-book-maker-2500/"}
+  "_note": "Paste each JVZoo or ClickBank affiliate link in 'affiliate' once approved, then run: python3 _build/build.py. While it is empty the button goes to the vendor's own site and earns nothing.",
+  "callfluent": {
+    "affiliate": "",
+    "vendor": "https://callfluent.com/"
+  },
+  "agentsmith": {
+    "affiliate": "",
+    "vendor": "https://agentsmith.talk/"
+  },
+  "qroq": {
+    "affiliate": "",
+    "vendor": "https://qroq-qr.com/"
+  },
+  "starprofits-ai": {
+    "affiliate": "",
+    "vendor": "https://starprofitsai.com/"
+  },
+  "revrescue-ai": {
+    "affiliate": "",
+    "vendor": "https://sales.revrescueapp.com/"
+  },
+  "leadsgorilla": {
+    "affiliate": "",
+    "vendor": "https://leadsgorilla.io/"
+  },
+  "interactr": {
+    "affiliate": "",
+    "vendor": "https://interactr.io/"
+  },
+  "easy-sketch-pro": {
+    "affiliate": "",
+    "vendor": "https://easysketchpro.com/"
+  },
+  "sqribble": {
+    "affiliate": "",
+    "vendor": "https://sqribble.com/"
+  },
+  "ai-childrens-book-maker": {
+    "affiliate": "",
+    "vendor": "https://gptdash.com/childrens-book-maker-2500/"
+  },
+  "instadoodle": {
+    "affiliate": "",
+    "vendor": "https://instadoodle.com/"
+  },
+  "salehoo": {
+    "affiliate": "",
+    "vendor": "https://www.salehoo.com/"
+  }
 }
